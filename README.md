@@ -67,5 +67,4 @@ http://metabase.simulative.ru/public/dashboard/f1a79940-a814-4c4c-b381-f9f2b63ae
 
 ## 📎 Дополнительно
 
-Подробное описание методологии и выводов представлено в файле  
-`analysis/analysis.txt`
+Подробное описание методологии и выводов представлено в папке `analysis/`
